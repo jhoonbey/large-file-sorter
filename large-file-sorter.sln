@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E4551AB6-14F1-4AF3-94D5-ADC0E7C35D0A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileGenerator", "src\FileGenerator\FileGenerator.csproj", "{46130F9A-55CC-4E64-AF3C-D76CBB0AA339}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileSorter", "src\FileSorter\FileSorter.csproj", "{FE9E1325-7006-44DC-ACA7-EFAF44D42B70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileSorter.Tests", "tests\FileSorter.Tests\FileSorter.Tests.csproj", "{B777D213-0172-4F9F-8E5A-789C000110E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{46130F9A-55CC-4E64-AF3C-D76CBB0AA339}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46130F9A-55CC-4E64-AF3C-D76CBB0AA339}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46130F9A-55CC-4E64-AF3C-D76CBB0AA339}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46130F9A-55CC-4E64-AF3C-D76CBB0AA339}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE9E1325-7006-44DC-ACA7-EFAF44D42B70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE9E1325-7006-44DC-ACA7-EFAF44D42B70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE9E1325-7006-44DC-ACA7-EFAF44D42B70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE9E1325-7006-44DC-ACA7-EFAF44D42B70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B777D213-0172-4F9F-8E5A-789C000110E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B777D213-0172-4F9F-8E5A-789C000110E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B777D213-0172-4F9F-8E5A-789C000110E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B777D213-0172-4F9F-8E5A-789C000110E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{46130F9A-55CC-4E64-AF3C-D76CBB0AA339} = {E4551AB6-14F1-4AF3-94D5-ADC0E7C35D0A}
+		{FE9E1325-7006-44DC-ACA7-EFAF44D42B70} = {E4551AB6-14F1-4AF3-94D5-ADC0E7C35D0A}
+		{B777D213-0172-4F9F-8E5A-789C000110E5} = {E4551AB6-14F1-4AF3-94D5-ADC0E7C35D0A}
+	EndGlobalSection
+EndGlobal
